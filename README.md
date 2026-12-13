@@ -1,6 +1,6 @@
 ## Raven Bin
 
-## Professional skills
+### Professional skills
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" alt="HTML5" />
@@ -13,7 +13,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualbasic/visualbasic-original.svg" width="48" alt="VBA" />
 </p>
 
-## Personal projects skills
+### Personal projects skills
 
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" width="48" alt="Lua" />
