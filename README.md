@@ -18,6 +18,4 @@
 <p>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" width="48" alt="Lua" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/love2d/love2d-original.svg" width="48" alt="Love2D" title="Love2D" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" alt="Linux" />
 </p>
